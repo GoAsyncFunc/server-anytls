@@ -4,7 +4,7 @@ go 1.25.6
 
 require (
 	github.com/GoAsyncFunc/uniproxy v0.0.12
-	github.com/anytls/sing-anytls v0.0.11
+	github.com/anytls/sing-anytls v0.0.13
 	github.com/juju/ratelimit v1.0.2
 	github.com/sirupsen/logrus v1.9.4
 	github.com/urfave/cli/v2 v2.27.7
